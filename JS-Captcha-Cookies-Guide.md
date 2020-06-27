@@ -13,3 +13,5 @@ For example, the NID when right clicked and copied in the top of the Data sectio
 For Chrome it's a bit easier, just right click edit value and copy it directly, no modification needed.
 6) Enter the values on your phone. At the risk of garbling the values by copying them over manually, I recommend using something like a QR code generator or cloud notes app that would let you do that without manual typing.
 7) Done! Note that it may take a bit for it to start working, so be patient.
+
+NOTE: If captchas stop being automatically accepted, your SID and NID may have changed and need to be re-entered.
